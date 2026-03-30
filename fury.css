@@ -1,0 +1,65 @@
+body { margin: 0; overflow: hidden;  }
+.pixelblue}
+width:140px;
+height: 260px;
+background-color:blue;
+  position: absolute;
+}
+.camera-container {
+  width: 100vw;  
+  height: 100vh; 
+  position: relative;
+  overflow: hidden;
+  background-color: #000;
+}
+
+#cenario {
+  width: 5000px;
+  height: 60%vh; 
+  position: absolute;
+}
+
+.personagem {
+  width: 200px; 
+  height: auto;
+  position: absolute;
+  margin-top: -150px;
+  left: 100px;
+}
+
+.direita { 
+  width:90px; 
+  margin-left:130px; 
+  margin-top: 230px; 
+  position: absolute;
+}
+.esquerda {
+  width:90px;
+  margin-left:20px; 
+  margin-top: 230px; 
+  position: absolute;
+}
+.atacar {
+  width:60px;
+  margin-left: 190px;
+  margin-top: 340px; 
+  position: absolute; 
+}
+.pular {
+  width:60px;
+  margin-left: 290px;
+  margin-top: 340px;
+  position: absolute;
+}
+.subirdecher { 
+  width:60px;
+  margin-left: 290px; 
+  margin-top: 260px;
+  position: absolute; 
+}
+.pixelfury{
+  width:400px;
+  height: 290px;
+  margin-top: 399px;
+  position: absolute;
+}

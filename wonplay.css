@@ -1,0 +1,14 @@
+body{
+  background-color: navy;
+}
+.logo{margin-left: -50px;position: absolute;
+}
+.jogo{
+  width:300px;
+  height: 300px;
+  border-radius: 30px;
+  border: 20px solid black;
+  margin-top: 800px;
+  margin-left: 100px;
+  position: absolute;
+}

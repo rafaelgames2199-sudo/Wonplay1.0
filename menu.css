@@ -1,0 +1,60 @@
+body{
+  
+  background-color: red;
+}
+
+.text{
+  
+  font-style: normal;
+  font-weight: bold;     
+  text-transform: none;  
+  letter-spacing: 0px;   
+  font-size: 90px;
+  margin-top: 410px;
+  margin-left:250px;
+  align-items: center;
+  font-family: "Bitcount Grid Double Ink", system-ui;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "CRSV" 250.50,
+    "ELSH" 300.50,
+    "ELXP" 250.50,
+    "SZP1" 500.50,
+    "SZP2" 400.50,
+    "XPN1" 300.50,
+    "XPN2" 200.50,
+    "YPN1" 100.50,
+    "YPN2" 100.50;
+  position: absolute;
+}
+
+.jogar{
+  font-size: 200px;
+  border:0px;
+  background-color: transparent;
+  margin-left: 350px;
+  margin-top: 700px;
+ font-family: "Grenze Gotisch", serif;
+  
+  position: absolute;
+}
+
+.opção{
+  border:0px;
+  margin-left: 350px;
+  margin-top: -490px;
+   font-size: 120px;
+  background-color: transparent;
+  font-family: "Grenze Gotisch", serif;
+  position: absolute;
+}
+.pixelpreto1{
+  width:999px;
+  height:1900px;
+  margin-top: -6px;
+  margin-left: -10px;
+  border:65px solid black;
+}
